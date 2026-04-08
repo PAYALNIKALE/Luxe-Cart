@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* ------------------------------
+   Root theme (LIGHT ONLY)
+-------------------------------- */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* ------------------------------
+   Base styles
+-------------------------------- */
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter); /* DEFAULT FONT */
+  min-height: 100%;
+}
+
+/* ------------------------------
+   Auto typography (Luxury setup)
+-------------------------------- */
+
+/* All headings → Cinzel */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-cinzel), serif;
+  letter-spacing: 0.04em;
+}
+
+/* Editorial / luxury text */
+.subtitle,
+.serif {
+  font-family: var(--font-playfair), serif;
+}
+
+/* ------------------------------
+   Optional utility classes
+-------------------------------- */
+.font-cinzel {
+  font-family: var(--font-cinzel), serif;
+}
+
+.font-playfair {
+  font-family: var(--font-playfair), serif;
+}
+
+.font-inter {
+  font-family: var(--font-inter), sans-serif;
+}

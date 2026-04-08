@@ -1,0 +1,42 @@
+export const products = [
+  {
+    id: 1,
+    title: "Floral Kurti",
+    price: 1299,
+    category: "women",
+    slug: "floral-kurti",
+    img: "/assets/PRODUCTS-WOMENS/kurties1.jpg",
+  },
+  {
+    id: 2,
+    title: "Pink Kurti",
+    price: 1599,
+    category: "women",
+    slug: "pink-kurti",
+    img: "/assets/PRODUCTS-WOMENS/kurties2.jpg",
+  },
+  {
+    id: 3,
+    title: "Men Casual Shirt",
+    price: 1799,
+    category: "men",
+    slug: "men-casual-shirt",
+    img: "/assets/PRODUCTS-MENS/shirt1.jpg",
+  },
+  {
+    id: 4,
+    title: "Kids Dress",
+    price: 999,
+    category: "kids",
+    slug: "kids-dress",
+    img: "/assets/PRODUCTS-KIDS/kids1.jpg",
+  },
+  {
+    id: 5,
+    title: "Wireless Headphones",
+    price: 2999,
+    category: "electronics",
+    slug: "wireless-headphones",
+    img: "/assets/PRODUCTS-ELECTRONICS/headphone1.jpg",
+  },
+];
